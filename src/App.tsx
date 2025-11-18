@@ -1,24 +1,20 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import DateInput from "./components/Calendar/DateInput";
 
 function App() {
+  const [name, setName] = useState("");
+  const [age, setAge] = useState("");
+  const [doj, setDoj] = useState<Date | null>(null);
+  const [dor, setDor] = useState<Date | null>(null);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: 30 }}>
+      <h2>Calender</h2>
+
+      <DateInput label="Date of Joining" value={doj} onChange={setDoj} />
+      <DateInput label="Date of Resignation" value={dor} onChange={setDor} />
+
+      <button style={{ padding: "8px 16px", marginTop: 20 }}>Submit</button>
     </div>
   );
 }

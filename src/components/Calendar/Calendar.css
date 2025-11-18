@@ -1,0 +1,84 @@
+.cal-wrapper {
+  width: 320px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+  transition: all 0.2s ease;
+}
+
+.cal-wrapper:hover {
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.12);
+}
+
+.cal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.cal-header button {
+  border: none;
+  background: #f3f4f6;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+  font-weight: 500;
+}
+
+.cal-header button:hover {
+  background: #e5e7eb;
+  transform: translateY(-1px);
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 6px;
+}
+
+.weekday {
+  font-weight: 600;
+  font-size: 14px;
+  padding: 6px 0;
+  color: #374151;
+}
+
+.cell {
+  height: 40px;
+  padding-top: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.2s ease, transform 0.15s ease;
+  font-size: 14px;
+  color: #111827;
+}
+
+.cell:hover {
+  background: #e5efff;
+  transform: scale(1.05);
+}
+
+.cell.empty {
+  background: #f9fafb;
+  color: transparent;
+  pointer-events: none;
+  border-radius: 10px;
+}
+
+.cell.selected {
+  background: #2563eb;
+  color: white;
+  border-radius: 10px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+  transition: all 0.2s ease;
+}
+
+.cell.selected:hover {
+  background: #1e4ec9;
+}
